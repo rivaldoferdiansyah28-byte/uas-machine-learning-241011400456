@@ -1,5 +1,4 @@
 # TUGAS UAS MACHINE LEARNING
-## K-Means Clustering, PCA + K-Means, dan Q-Learning
 
 ### Identitas Mahasiswa
 - **Nama:** Rivaldo Ferdiansyah
